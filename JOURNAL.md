@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 12h | 3 |
+| Week 3 | Tier 1 | 12.57h | 3 |
 
 ## Contents
 
@@ -54,10 +54,14 @@ I completely rerouted the pcb in order or use the rotary knob's click function. 
 
 ### 2026-10-23: I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. Ho
 
-**2h**
+**2.57h**
 
 I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. However, that doesn't mean I haven't tried, in fact, I actually tried really hard with this code so I really hope it's good! I did use the given template but changed it to match my design.
 
-![Screenshot 2026-10-23 at 9.09.04 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/1d0057f5302f48880bdac7242cbf28b13339ec34f8b1f98ca37e38264fbc1dae.png)
+![Screenshot 2026-10-23 at 9.09.04 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2
+
+![Screenshot 2026-12-07 at 10.57.35 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/79276f131762d7cfdb35a0c1d28495704627b20da90d025419dde93d42380020.png)
+
+![Screenshot 2026-12-07 at 10.57.57 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/c25a338e5de8058bf5b00c557c16f4195dbbabdd2dec06e82d9d5a1a2f196c26.png)
 
 ![Screenshot 2026-10-23 at 9.09.13 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/83cc464dfd9a90e55d3753fc4d1e1f955ab9c3aa406b24589a9890de9d003adc.png)
