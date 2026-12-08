@@ -35,7 +35,7 @@ My firmware uses the template that was given in the tutorial however it is adjus
 
 <img width="527" height="390" alt="Screenshot 2026-10-23 at 9 11 20 PM" src="https://github.com/user-attachments/assets/b1d430b0-367f-418b-bde5-a7f3330546c6" />
 
-## Finished KiCad Schematic
+## Schematic
 
 <img width="667" height="549" alt="Screenshot 2026-12-07 at 10 52 30 PM" src="https://github.com/user-attachments/assets/af5a58ac-9e3a-45ca-b75f-27aedfaf6f19" />
 
