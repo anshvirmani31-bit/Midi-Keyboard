@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 12.57h | 3 |
+| Week 3 | Tier 1 | 13h | 3 |
 
 ## Contents
 
@@ -54,9 +54,9 @@ I completely rerouted the PCB in order to use the rotary knob's click function. 
 
 ### 2026-10-23: I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. Ho
 
-**2.57h**
+**3h**
 
-I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. However, that doesn't mean I haven't tried, in fact, I actually tried really hard with this code so I really hope it's good! I did use the given template but changed it to match my design.
+I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. However, that doesn't mean I haven't tried, in fact, I actually tried really hard with this code so I really hope it's good! I did use the given template but changed it to match my design. During revision, I realized that I had a few errors in my DRC test. The problem was, I just couldn't figure out what they meant. Eventually I found out that in the footprint of one of the parts, there was apparently two layers (the courtyard and I believe edge.cuts) that didn't have enough clearance/were too close together. It was then that I realized, if I scroll down in the tutorial, it literally says I can ignore these errors. That being said, I did actually manage to fix these errors by changing the shape of the courtyard layer, and turning it from being curved, to just a standard rectangle. After that, I updated the footprint for each of the parts.
 
 ![Screenshot 2026-10-23 at 9.09.04 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2
 
