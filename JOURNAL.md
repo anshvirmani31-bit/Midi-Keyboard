@@ -14,17 +14,17 @@
 
 ## Contents
 
-1. [2026-10-21: I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive keys into my own, unique footprint. I also decide](#2026-10-21-i-designed-the-schematic-based-on-the-tutorial-ho)
+1. [2026-10-21: I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive touch pads into my own, unique footprint. I also](#2026-10-21-i-designed-the-schematic-based-on-the-tutorial-ho)
 2. [2026-10-22: ![Screenshot 2026-10-23 at 9.11.20 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/fd9abd3a5c82a097d3c4005885001ccb3ce92894453d4c35d2c41d84ae0ef429.png)](#2026-10-22-screenshot-2026-10-23-at-91120-pmhttpshalflifehac)
 3. [2026-10-23: I revised and fixed a couple of bugs/errors in my code, it's better now and it's my hope that it'll actually work. Like I've said before, I have zero experience with coding, it's just not my thing. Ho](#2026-10-23-i-revised-and-fixed-a-couple-of-bugserrors-in-my-)
 
 ## Design
 
-### 2026-10-21: I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive keys into my own, unique footprint. I also decide
+### 2026-10-21: I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive touch pads into my own, unique footprint. I also
 
 **3h**
 
-I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive keys into my own, unique footprint. I also decided to the 10 capacitive keys instead of 7, 2 switches instead of 3, and no slides because those were a bit out of my budget. It's going well so far, I plan on locking in on the next session and making it at least like 4 hours or something!
+I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive touch pads into my own, unique footprint. I also decided to do 10 capacitive keys instead of 7, 2 switches instead of 3, and no slides because those were a bit out of my budget.  I actually found the slides for cheap on aliexpress however it was $18 shipping so I couldn't get them. It's going well so far, I plan on locking in on the next session and making it at least like 4 hours or something! 
 
 ![Screenshot 2026-10-21 at 7.02.58 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/cb27aa2246589d106cc15983da3dc0c2b69762301bf346d6fa336a9e3b9969cc.png)
 
