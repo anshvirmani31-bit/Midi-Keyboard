@@ -24,7 +24,7 @@
 
 **3h**
 
-I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive touch pads into my own, unique footprint. I also decided to do 10 capacitive keys instead of 7, 2 switches instead of 3, and no slides because those were a bit out of my budget.  I actually found the slides for cheap on aliexpress however it was $18 shipping so I couldn't get them. It's going well so far, I plan on locking in on the next session and making it at least like 4 hours or something! 
+I designed the schematic based on the tutorial however I put my own touches on it. I started of by changing the piano key footprint for the capacitive touch pads into my own, unique footprint. I also decided to do 10 capacitive keys instead of 7, 2 switches instead of 3, and no slides because those were a bit out of my budget.   For my PCB, I've decided to go with a black board, because I think it will match the theme well. I actually found the slides for cheap on AliExpress however it was $18 shipping so I couldn't get them. It's going well so far, I plan on locking in on the next session and making it at least like 4 hours or something! When making the schematic, I spent a while learning how to chain the RGB things and actually understanding the logic behind them.
 
 ![Screenshot 2026-10-21 at 7.02.58 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/cb27aa2246589d106cc15983da3dc0c2b69762301bf346d6fa336a9e3b9969cc.png)
 
